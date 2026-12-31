@@ -2,6 +2,10 @@
 
 This version preserves the hackathon workflow for problem 11. Paste a short HTML example, apply a suggested fix and compare the two scans. Review the result manually before using it. For current development and new bug reports, see [AccessFix](https://github.com/priyanshubishtme/AccessFix).
 
+**Where to start**
+
+Use this edition to reproduce the original PS 11 workflow. Scan one unlabeled input, add its label and rescan. Use [AccessFix](https://github.com/priyanshubishtme/AccessFix) for new development.
+
 > **Status: Phase B.** Paste HTML or a URL, or crawl one host (signed in). Verified source fixes,
 > optional AI drafts, accounts, private scans, share links, and the results workbench. Quotas are
 > off unless `QUOTAS_ENABLED=true`. Memory store by default; Mongo when you set `STORE=mongo`.
@@ -153,3 +157,7 @@ The score covers automated checks only. It is not a WCAG conformance claim. See
 [docs/06-scoring-spec.md](docs/06-scoring-spec.md).
 
 See [docs/03-architecture.md](docs/03-architecture.md), [docs/10-deploy.md](docs/10-deploy.md), [docs/11-demo-script.md](docs/11-demo-script.md), and [docs/12-phase-b.md](docs/12-phase-b.md).
+
+## Code reuse
+
+The [MIT license](LICENSE) applies to original source code contributed by Priyanshu Bisht and participating collaborators who authorized this license. This grant excludes third-party code, artwork, media, fonts, model weights, datasets, personal documents and branding. Existing notices and attribution requirements remain in effect.
