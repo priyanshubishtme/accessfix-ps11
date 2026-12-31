@@ -1,9 +1,6 @@
-# AccessFix
+# AccessFix · PS 11 edition
 
-Paste HTML, get WCAG 2.2 AA issues in plain language, apply **real source fixes** in an isolated
-preview, and see a **verified** before/after score. Fix-first, no overlays, works with the LLM off.
-
-Hackathon problem statement PS 11: "Web Accessibility Auditor + Fix-Suggester".
+This version preserves the hackathon workflow for problem 11. Paste a short HTML example, apply a suggested fix and compare the two scans. Review the result manually before using it. For current development and new bug reports, see [AccessFix](https://github.com/priyanshubishtme/AccessFix).
 
 > **Status: Phase B.** Paste HTML or a URL, or crawl one host (signed in). Verified source fixes,
 > optional AI drafts, accounts, private scans, share links, and the results workbench. Quotas are
